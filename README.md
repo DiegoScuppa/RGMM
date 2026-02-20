@@ -1,0 +1,30 @@
+# Riemannian Gradient Method with Momentum (RGMM)
+Implementation of a globally convergent gradient method with momentum for Riemannian optimization presented in 
+
+[D. Scuppa - Riemannian Gradient Method with Momentum - arXiv:[to appear] [math.OC]](-)
+
+
+## Installation
+
+A working installation of **MATLAB** and **Manopt** is required.
+
+
+## Repository Structure
+
+The main directory contains the file `rgmm.m`, which implements the **RGGM** solver developed in this work.  
+Details on the required inputs and produced outputs are provided in the code documentation.
+
+The file `run_all.m` runs all the 15 problems, each with 5 combinations of parameters, and starting from 10 different initial points, comparing **RGGM** with other solvers from **Manopt** (**RBB**, **RCG**, **RTR**, and **RLBFGS**)
+
+The directory also includes the `performance_profile.m` code, which reproduces the performance profiles reported in the paper, and the `write_table.m` code, which reproduces the LaTeX tables containing average results on test problems, which are displayed in the `tables_mean_std.pdf` file.
+
+The folder `results` contains 75 files `.mat`, one for each problem, containing the detailed results for each initialization. The folder `figures` contains the CPU-time, iterations and function evaluations performance profiles, both in `.fig` and `.pdf` format.
+
+
+## Acknowledgements
+
+In case you employed our code for research purposes, please cite:
+
+```
+[to appear]
+```
