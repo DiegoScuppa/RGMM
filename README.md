@@ -1,7 +1,7 @@
 # Riemannian Gradient Method with Momentum (RGMM)
 Implementation of a globally convergent gradient method with momentum for Riemannian optimization presented in 
 
-[D. Scuppa - Riemannian Gradient Method with Momentum - arXiv:[to appear] [math.OC]](-)
+[F. Leggio and D. Scuppa - Riemannian Gradient Method with Momentum - arXiv:[to appear] [math.OC]](-)
 
 
 ## Installation
