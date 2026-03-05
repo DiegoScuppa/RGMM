@@ -1,12 +1,12 @@
 # Riemannian Gradient Method with Momentum (RGMM)
 Implementation of a globally convergent gradient method with momentum for Riemannian optimization presented in 
 
-[D. Scuppa - Riemannian Gradient Method with Momentum - arXiv:[to appear] [math.OC]](-)
+[F. Leggio and D. Scuppa - Riemannian Gradient Method with Momentum - arXiv:2603.04078 [math.OC]](https://arxiv.org/abs/2603.04078)
 
 
 ## Installation
 
-A working installation of **MATLAB** and **Manopt** is required.
+A working installation of **MATLAB** and **Manopt** (https://www.manopt.org/) is required.
 
 
 ## Repository Structure
@@ -26,5 +26,13 @@ The folder `results` contains 75 files `.mat`, one for each problem, containing 
 In case you employed our code for research purposes, please cite:
 
 ```
-[to appear]
+@misc{leggio2026riemanniangradientmethodmomentum,
+      title={Riemannian Gradient Method with Momentum}, 
+      author={Filippo Leggio and Diego Scuppa},
+      year={2026},
+      eprint={2603.04078},
+      archivePrefix={arXiv},
+      primaryClass={math.OC},
+      url={https://arxiv.org/abs/2603.04078}, 
+}
 ```

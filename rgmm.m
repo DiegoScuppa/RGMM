@@ -90,7 +90,8 @@ function [x, cost, info, options] = rgmm(problem, x, options)
 %   
 %
 % The implementation of the RGMM is based on the paper:
-% D. Scuppa, "Riemannian Gradient Method with Momentum", to appear
+% F. Leggio and D. Scuppa, "Riemannian Gradient Method with Momentum",
+% submitted, 2026, available at https://arxiv.org/abs/2603.04078
 %
 % The code is written modyfing the Manopt's "barzilaiborwein.m", based on the paper:
 %
